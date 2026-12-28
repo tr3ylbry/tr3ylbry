@@ -4,8 +4,8 @@ I'm a full-stack software engineer in Tucson, Arizona. I work on what happens be
 
 ### Three projects to explore
 
-**[Marketplace Posting Assistant](https://github.com/tr3ylbry/MarketplacePostingApp/blob/25f8431f13a558dac8e9c665b95f571a4742ec37/docs/demo/README.md)**
-A musician lists one pedal in several places. When it sells, which ads still need attention? The illustrated walkthrough uses sample records. The [full-stack design](https://github.com/tr3ylbry/MarketplacePostingApp/blob/25f8431f13a558dac8e9c665b95f571a4742ec37/docs/architecture.md) covers PostgreSQL, private photos and competing edits. The repository's default branch is the earlier prototype.
+**[Marketplace Posting Assistant](https://github.com/tr3ylbry/MarketplacePostingApp)**
+A musician lists one pedal in several places. When it sells, which ads still need attention? The [Treydmark Labs case study](https://www.treydmarktech.com/labs/marketplace-posting-assistant) shows how the seller tracks them. The full-stack app on `main` runs locally and can import drafts from the original browser prototype. [Architecture notes](https://github.com/tr3ylbry/MarketplacePostingApp/blob/main/docs/architecture.md) cover PostgreSQL, private photos and competing edits.
 
 **[Treydmark Trivia](https://treydmarktech.com/labs/treydmark-trivia)**
 Play against a local search index and see why it chose an answer. The [current browser project](https://github.com/tr3ylbry/treydmark-trivia) and the [earlier Java server](https://github.com/tr3ylbry/treydmark-trivia/blob/main/docs/DURABLE-GAMES.md) take different approaches to keeping a game going.
