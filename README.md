@@ -17,4 +17,4 @@ Our four-person team built the original game in Java. I'm continuing it independ
 
 I run [Treydmark Tech](https://treydmarktech.com/), where I design and build websites for service businesses. [Selected work](https://treydmarktech.com/projects) shows client projects. [Treydmark Labs](https://treydmarktech.com/labs) is where I share independent experiments and playable builds.
 
-[LinkedIn](https://www.linkedin.com/in/harry-bryant-iii-a189a319b/) · [Project inquiries](https://treydmarktech.com/#contact)
+[LinkedIn](https://www.linkedin.com/in/harry-bryant-iii-a189a319b/) · [Project Inquiries](https://treydmarktech.com/#contact)
